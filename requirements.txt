@@ -1,0 +1,3 @@
+# Only cert_install.py needs third-party packages.
+pyOpenSSL
+requests
